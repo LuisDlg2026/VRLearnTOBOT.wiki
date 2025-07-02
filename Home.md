@@ -8,7 +8,7 @@ El objetivo de esta Wiki es proporcionar una documentación detallada tanto para
 
 Para empezar, explora las siguientes secciones:
 
-*   **[[Visión General del proyecto]]**: Entiende el propósito, la motivación y los objetivos pedagógicos de VRLearnTobot.
+*   **[[Visión general del proyecto]]**: Entiende el propósito, la motivación y los objetivos pedagógicos de VRLearnTobot.
 *   **[[Arquitectura del software]]**: Para desarrolladores. Un análisis profundo del diseño técnico, incluyendo el patrón MVC y el sistema híbrido.
 *   **[[Lenguaje de comandos (DSL)]]**: La referencia completa de todos los comandos que puedes usar para programar el robot.
 *   **[[Manual de usuario]]**: Una guía paso a paso sobre cómo seleccionar un desafío, programar y ejecutar tu código.
