@@ -7,6 +7,7 @@ El desarrollo inicial se basó en el estudio y refactorización de la librería 
 *   **Vista:** Componentes de Unity (`BlockView`, `InputView`) que renderizan el modelo.
 *   **Controlador:** Un conjunto de clases (`BlockController`, `ToolboxController`, etc.) que gestionan la interacción del usuario y la comunicación entre Modelo y Vista.
 * En esta primera fase se intento diseñar desde cero un sistema que emulara el entorno de desarrolo pero tras un período intenso de desarrollo se tomo la decisión junto al tutor de llevar a  cabo un enfoque híbrido y adaptar la arquitectura de UBlockly para la simulación de los bloques. El desarrollo de una adaptación a scratch necesita de un tiempo de desarrollo mayor que el de un TFG. 
+* En la documentación obrante se ha mantenido esta primera fase por si en un futuro se vuelve a retomar dicho diseño.
 
 ### Fase 2: Pivote y arquitectura híbrida final
 Ante la complejidad descrita anteriormente de un motor de layout visual completo, el proyecto pivotó hacia un MVP híbrido. La arquitectura se simplificó y se centró en los siguientes componentes:
