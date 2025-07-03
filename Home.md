@@ -1,6 +1,6 @@
 # Bienvenido a la Wiki de VRLearnTobot
 
-¡Bienvenido al centro de documentación de **VRLearnTobot**! Este proyecto es un laboratorio virtual de programación robótica desarrollado como Trabajo Fin de Grado en Ingeniería Informática en la Universidad de Burgos.
+¡Bienvenido al centro de documentación de **VRLearnTobot**! Este proyecto es un laboratorio virtual de programación robótica desarrollado como Trabajo Fin de Grado dentro del Grado en Ingeniería Informática de la Universidad de Burgos.
 
 El objetivo de esta Wiki es proporcionar una documentación detallada tanto para usuarios finales como para desarrolladores interesados en comprender, utilizar o extender el proyecto.
 
