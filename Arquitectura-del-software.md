@@ -17,6 +17,6 @@ Ante la complejidad descrita anteriormente de un motor de layout visual completo
 *   **`CommandParser` (Lógica/Intérprete):** Analiza el DSL y lo convierte en una lista de instrucciones (`List<Instruction>`). Este es el núcleo del "compilador".
 *   **`GameManager` (Controlador central):** Orquesta el flujo desde la UI hasta la ejecución.
 *   **`RobotController` (Modelo/Ejecutor):** Representa al robot en la simulación y ejecuta las instrucciones.
-*  ** `BlockController` (Controlador): ** Se encarga de la creación de los bloques y su comportamiento dentro del área de trabajo conectando los modelos con las vistas.
-* **`ToolBoxcontroller`(Controlador): ** Se encarga de llevar a cabo la disposición de las categorías en el panel específico.
-* **`WorkSpaceController`(Controlador): ** Se encarga de gestionar toda la información relativa al espacio de trabajo.
+*  ** `BlockController` (Controlador):** Se encarga de la creación de los bloques y su comportamiento dentro del área de trabajo conectando los modelos con las vistas.
+* **`ToolBoxcontroller`(Controlador):** Se encarga de llevar a cabo la disposición de las categorías en el panel específico.
+* **`WorkSpaceController`(Controlador):** Se encarga de gestionar toda la información relativa al espacio de trabajo.
