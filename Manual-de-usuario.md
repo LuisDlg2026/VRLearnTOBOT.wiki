@@ -46,3 +46,15 @@ En la aplicación podrás utilizar distintas cámaras para ver el funcionamiento
 * **Top Cam** o cámara superior que permite ver la ejecución del robot desde arriba
 * **Lateral Cam** que permite ver el movimiento del robot desde un lado de la mesa de trabajo.
 * **Follow Cam** que nos permite ver el movimiento desde detrás del robot.
+
+
+#### 6. Referencia rápida de comandos (DSL)
+
+| Comando              | Sintaxis                       | Descripción                                  |
+| -------------------- | ------------------------------ | -------------------------------------------- |
+| **Mover**            | `mover <N> pasos`              | Mueve el robot hacia adelante `N` pasos.     |
+| **Girar**            | `girar <izquierda / derecha>`  | Rota el robot 90 grados.                     |
+| **Bucle Finito**     | `repetir <N> veces`            | Repite los comandos anidados `N` veces.      |
+| **Bucle Infinito**   | `repetir por_siempre`          | Repite los comandos anidados indefinidamente.  |
+| **Fin de Bucle**     | `fin_repetir`                  | Marca el final de un bloque `repetir`.         |
+| **Mover por Tiempo** | `mover_durante <N> segundos`   | Mueve el robot durante `N` segundos.         |
