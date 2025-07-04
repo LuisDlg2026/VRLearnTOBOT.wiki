@@ -48,7 +48,7 @@ En la aplicación podrás utilizar distintas cámaras para ver el funcionamiento
 * **Follow Cam** que nos permite ver el movimiento desde detrás del robot.
 
 
-#### 6. Referencia rápida de comandos (DSL)
+### 6. Referencia rápida de comandos (DSL)
 
 | Comando              | Sintaxis                       | Descripción                                  |
 | -------------------- | ------------------------------ | -------------------------------------------- |
