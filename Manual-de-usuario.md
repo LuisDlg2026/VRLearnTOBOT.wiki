@@ -17,7 +17,7 @@ En el caso de la programación por bloques podrás ver además un video de muest
 Para programar con bloques de colores, una vez en el entorno de programación, verás:
 * **Panel izquierdo** con la categoría de bloques que se pueden utilizar.
 * **Panel intermedio** donde se mostrarán los bloques de cada categoría (actualmente esta limitado a 3 categorías y pocos bloques)
-* ** Panel derecho** donde se arrastran y sueltan los bloques. El funcionamiento es similar a scratch. Los bloques se pueden unir, separar, juntar, etc.
+* **Panel derecho** donde se arrastran y sueltan los bloques. El funcionamiento es similar a scratch. Los bloques se pueden unir, separar, juntar, etc.
 * **Bandera verde** permite ejecutar el programa y te mostrará la pantalla de simulación donde verás el movimiento del robot y el tiempo que tarda en realizar las acciones.
 
 Para programar por comandos de texto:
